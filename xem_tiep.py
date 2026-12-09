@@ -10,14 +10,14 @@ class Node:
 
 
 class ContinueList:
-    """Danh sách liên kết đơn có head và tail."""
+    """Danh sách liên kết đơn có head, tail."""
 
     def __init__(self):
         self.head = None
         self.tail = None
 
     def to_text(self):
-        """Chuyển danh sách thành chuỗi các node nối bằng mũi tên."""
+        """Có sẵn. Chuỗi dạng "A -> B -> None"."""
         parts = []
         current = self.head
         while current is not None:
@@ -86,7 +86,7 @@ class ContinueList:
 
 
 def make_list():
-    """Tạo danh sách mẫu gồm bốn chương trình."""
+    """Có sẵn. Danh sách mẫu, chương trình xem gần nhất đứng đầu."""
     shows = ContinueList()
     for title in ["Cà phê sáng", "V-League vòng 5", "Thời sự 19h", "Phim tối thứ Bảy"]:
         shows.add_last(title)
