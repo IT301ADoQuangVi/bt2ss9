@@ -3,7 +3,7 @@ from xem_tiep import make_list, watch, finish, next_show
 
 
 def show_menu():
-    """In menu chính."""
+    """Có sẵn. In menu chính."""
     print()
     print("===== FPT PLAY - XEM TIẾP =====")
     print("1. Xem danh sách")
